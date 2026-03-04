@@ -1,4 +1,4 @@
-# Leviathan
+# Leviathon
 
 ## Problem Statement
 AI deployments suffer silent unhandled states, causal drift, and non-deterministic feedback loops across systems, leading to compounding unobservable divergence.
